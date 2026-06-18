@@ -1,0 +1,10 @@
+esultados de las pruebas en el navegador:
+
+1. Al ingresar a http://localhost:3000
+El navegador muestra el texto "Servidor activo". Esto sucede porque responde a la ruta raíz '/' configurada con el método GET, confirmando que el servidor está levantado y funcionando.
+
+2. Al ingresar a http://localhost:3000/saludo
+El navegador muestra el texto "Hola comunidad". El servidor identifica el endpoint '/saludo' y ejecuta la función que retorna este mensaje de texto plano.
+
+3. Al ingresar a http://localhost:3000/mensaje/juan
+El navegador muestra el texto "Hola juan". En esta ruta se utiliza un parámetro dinámico ':nombre'. El servidor captura la palabra 'juan' de la URL a través de 'req.params.nombre' y la concatena dinámicamente en la respuesta.

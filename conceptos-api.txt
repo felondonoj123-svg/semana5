@@ -1,0 +1,7 @@
+Explicación de la ruta POST /reporte:
+
+1. ¿Qué hace esta ruta?
+Esta ruta escucha solicitudes HTTP mediante el método POST en el endpoint '/reporte'. Está diseñada para recibir datos estructurados desde el cliente (en formato JSON) a través del cuerpo de la petición (req.body). Al procesar el 'mensaje' enviado, el servidor responde con un objeto JSON que confirma la recepción.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+Podría servir para que los vecinos envíen reportes en tiempo real desde una aplicación móvil o web, tales como: alertas de seguridad, reportar fallas en servicios públicos (un bache, una luminaria rota) o enviar sugerencias a la junta vecinal de forma organizada.
